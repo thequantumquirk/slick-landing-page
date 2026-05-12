@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slick Landing Page</title>
+  <meta name="description" content="A modern, high-converting landing page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="nav container">
+    <div class="logo">⚡ Nova</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#stats">Stats</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm" href="#contact">Get Started</a>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow">Launch faster. Look sharper.</div>
+        <h1>Build a landing page that actually feels premium.</h1>
+        <p>
+          A sleek, animated one-page site with bold typography, glowing gradients,
+          smooth interactions, and a clean conversion-focused layout.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Start Now</a>
+          <button class="btn btn-secondary" id="demoBtn">See Magic</button>
+        </div>
+        <div class="trust-row">
+          <span>Trusted by modern teams</span>
+          <div class="avatars">
+            <span>JS</span><span>BL</span><span>VT</span><span>RV</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="glass-card">
+          <div class="chip">Live Preview</div>
+          <h3>Conversion Rate</h3>
+          <div class="metric">+38%</div>
+          <div class="bars">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <p>Optimized layout, motion, and visual hierarchy that helps users act faster.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <div class="section-head">
+        <div class="eyebrow">Why it works</div>
+        <h2>Everything you need for a polished first impression</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <h3>Fast and lightweight</h3>
+          <p>Vanilla HTML, CSS, and JavaScript with no heavy framework overhead.</p>
+        </article>
+        <article class="feature reveal">
+          <h3>Smooth interactions</h3>
+          <p>Subtle scroll reveals, animated counters, and responsive micro-interactions.</p>
+        </article>
+        <article class="feature reveal">
+          <h3>Modern visual style</h3>
+          <p>Glassmorphism, gradients, soft shadows, and strong spacing throughout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stats" class="stats container reveal">
+      <div class="stat-card">
+        <strong class="count" data-target="120">0</strong>
+        <span>Projects launched</span>
+      </div>
+      <div class="stat-card">
+        <strong class="count" data-target="38">0</strong>
+        <span>Avg. conversion lift</span>
+      </div>
+      <div class="stat-card">
+        <strong class="count" data-target="99">0</strong>
+        <span>Performance score</span>
+      </div>
+    </section>
+
+    <section id="contact" class="cta container reveal">
+      <div>
+        <div class="eyebrow">Ready to ship</div>
+        <h2>Make your first impression unforgettable.</h2>
+        <p>Use this landing page as a clean starting point and customize it however you want.</p>
+      </div>
+      <a class="btn" href="mailto:hello@example.com">Contact Us</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
